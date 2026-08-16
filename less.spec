@@ -5,7 +5,7 @@
 Summary:	A text file browser similar to more, but better
 Name:		less
 Version:	704
-Release:	1
+Release:	2
 License:	GPLv3+ or BSD-like
 Group:		File tools
 Url:		https://www.greenwoodsoftware.com/less
@@ -50,6 +50,7 @@ install -m644 lessecho.1 %{buildroot}%{_mandir}/man1
 %files
 %doc README NEWS
 %{_bindir}/*
+%{_libexecdir}/*
 %doc %{_mandir}/man1/*
 %{_sysconfdir}/profile.d/*
 
