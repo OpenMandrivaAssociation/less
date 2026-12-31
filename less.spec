@@ -2,7 +2,7 @@
 
 Summary:	A text file browser similar to more, but better
 Name:		less
-Version:	714
+Version:	718
 Release:	1
 License:	GPLv3+ or BSD-like
 Group:		File tools
@@ -33,7 +33,7 @@ find . -name "*.[ch]" | xargs chmod 0644
 
 rel=$(awk -F'"' '/char version\[/ { print $2; exit }' version.c)
 for base in less lesskey lessecho; do
-	sed -e "s;@@VERSION@@;${rel};" -e "s;@@DATE@@;23 Nov 2026;" \
+	sed -e "s;@@VERSION@@;${rel};" -e "s;@@DATE@@;31 Dec 2026;" \
 		"${base}.nro.VER" > "${base}.nro"
 done
 perl mkhelp.pl < less.hlp > help.c
